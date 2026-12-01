@@ -1,4 +1,4 @@
-# Modular homometry of binary words — working consolidation v0.3
+# Modular homometry of binary words — working consolidation v0.3.1
 
 2026-12-01 · Research direction: Sergi Garcia Mecinas · AI-assisted mathematical derivations, computations and cross-checks (ChatGPT and Claude). This is a working repository, not a peer-reviewed paper. Bibliographic priority and licensing remain open.
 
@@ -9,6 +9,8 @@ For a binary word, the profile P_m records the number of consecutive windows of 
 - [Mixed-radix catalogue theorem](CATALOGUE_THEOREM.md): for any m≥2 and r≥1, 2^r pairwise non-equicomposable words of length 2(m+1)3^r−1 share P_m. In the general construction the first differing orientation j determines both the first unequal full histogram (d=αB_j+1) and the exact modular equality criterion m|KB_j, where B_j is the product of preceding radices. Catalogue fibres are prefix partitions, not a theorem about all binary words.
 - [Extended W theorem](EXTENDED_W.md): q≥2, b≥3, α≥K+1, K≥2 give words of length qbα−1 sharing P_m exactly for m|K. The explicit n=44 examples for m=3 and 4 refute the earlier spectrum conjecture. The conjectured minimum n_min(m)=6m+5 for m≥3 is still open; verified finite minima are 23, 29 and 35 for m=3, 4 and 5, respectively. The reported exhaustive census extends through n=38 for m=3 and 4, n=35 for m=5 and n=36 for m=6. No new exhaustive census was performed here.
 - [Arithmetic exclusion and binary autocorrelation](KATZ_NOTE.md): a primitive-root irreducibility criterion gives unequivocal prime lengths in the sense of Katz–Rahman–Ward. Its consequence of infinitely many unequivocal lengths is conditional on the relevant generalized Riemann hypothesis, not an unconditional solution or a priority claim.
+
+- [General lower bound](LOWER_BOUND.md): for m≥3, 2m+6≤n_min(m)≤6m+5. More generally, if non-equicomposable words share P_m for every m in a finite set M containing at least one modulus ≥3, their length is at least 2 deg(lcm_{m∈M}(y^m−1))+6. The proof is reproduced from Appendix A of the working manuscript v1.1; the upper bound follows from Extended W. The minimum conjecture remains open.
 
 ## Applications and completed exploration
 
@@ -26,6 +28,6 @@ The two historical modular ZIPs are unchanged. `archive/claude-preprint-v0.1-sup
 
 ## Next priorities
 
-Consolidate a mathematical preprint centred on the catalogue, q-group extension, first-difference/converse and arithmetic criterion. Seek expert feedback on the binary autocorrelation note; obtain full texts of Mardix (1990), Zobetz (1994), and relevant predecessors before claiming originality in polytypes. Leave the minimum conjecture explicitly open. Do not equate AI-assisted checks with human peer review.
+A consolidated English working manuscript v1.1 (10 pages) has been prepared, with the cyclic diffraction proof, the complement convention, the optical condition s|K and the general lower-bound proof. It remains an unpublished draft and is not included in this repository. Expert feedback on the binary autocorrelation criterion has been requested (the project owner reports having contacted Katz); no response is documented here. Obtain full texts of Mardix (1990), Fichtner (1986) and Zobetz (1994) before making any novelty claim for polytypes. Human review and licensing remain pending. The minimum conjecture is open. No new census or experiment was performed in this documentation revision.
 
 The companion [cosmological-homometry](https://github.com/sgarcia87/cosmological-homometry) repository concerns a different inverse problem for prescribed FLRW backgrounds. Its transfer theorems are not consequences of this modular construction; its physical restrictions and separate history remain unchanged.
