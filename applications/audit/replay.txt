@@ -1,0 +1,7 @@
+r=1 (L=48): criterio exacto de lags verificado desde las palabras: True
+   bit 0: peine d=28: Helstrom 0.788675  fórmula 0.788675
+r=2 (L=288): criterio exacto de lags verificado desde las palabras: True
+   bit 0: peine d=268: Helstrom 0.548113  fórmula 0.548113
+   bit 1: peine d=168: Helstrom 0.788675  fórmula 0.788675
+   cota (ocultar bit 1, leer bit 0): 0.5833; mejor de 400 canales aleatorios admisibles: 0.5481; todos ocultan el bit 1: True
+r=3 (L=1728): criterio exacto de lags verificado desde las palabras: True

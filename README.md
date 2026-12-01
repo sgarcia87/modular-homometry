@@ -1,28 +1,31 @@
-# Modular homometry — working consolidation v0.2
+# Modular homometry of binary words — working consolidation v0.3
 
-2026-12-01 · Research direction: Sergi Garcia Mecinas · AI-assisted derivations, code and reviews (ChatGPT and Claude). No human peer review or priority established. No license selected.
+2026-12-01 · Research direction: Sergi Garcia Mecinas · AI-assisted mathematical derivations, computations and cross-checks (ChatGPT and Claude). This is a working repository, not a peer-reviewed paper. Bibliographic priority and licensing remain open.
 
-## Current results
+## Mathematical core
 
-For binary words, the modular profile P_m records the counts of weights of all consecutive windows of each length, reduced modulo m. Pure modular collisions share P_m but differ in their full composition profiles C.
+For a binary word, the profile P_m records the number of consecutive windows of each length and weight residue modulo m. Purely modular collisions have equal P_m but different complete composition profiles C.
 
-1. **New catalogue theorem:** for any m≥2 and r≥1 there exist 2^r pairwise non-equicomposable words of length 2(m+1)3^r−1 with identical P_m. More generally, mixed radices b_j≥3 yield length 2α∏b_j−1, with exact criterion P_m(s_c)=P_m(s_c') iff m divides K∏_{i<j} b_i, where j is the first differing orientation bit. The first unequal full histogram is at d=α∏_{i<j}b_i+1. See [proof](CATALOGUE_THEOREM.md).
-2. **Extended W theorem:** q≥2, b≥3, α≥K+1, K≥2 yields a pure collision of length q b α−1 for exactly the moduli dividing K. This disproves the old spectrum conjecture n+1=2ab: n=44 works for m=3 and m=4. See [previous proof](EXTENDED_W.md).
-3. **Minimum conjecture:** n_min(m)=6m+5 for m≥3 remains open, verified computationally for m=3,4,5. The supplied Claude census has m=3 and 4 through n=38, m=5 through 35, m=6 through 36 (the latter reported in the older note). These censuses have not been rerun in full in this iteration. Uniqueness at the known minima remains a separate conjecture.
-4. **Arithmetic exclusion:** the primitive-root criterion in EXTENDED_W.md gives some prime prefix lengths at which modular observations determine a word up to reversal.
+- [Mixed-radix catalogue theorem](CATALOGUE_THEOREM.md): for any m≥2 and r≥1, 2^r pairwise non-equicomposable words of length 2(m+1)3^r−1 share P_m. In the general construction the first differing orientation j determines both the first unequal full histogram (d=αB_j+1) and the exact modular equality criterion m|KB_j, where B_j is the product of preceding radices. Catalogue fibres are prefix partitions, not a theorem about all binary words.
+- [Extended W theorem](EXTENDED_W.md): q≥2, b≥3, α≥K+1, K≥2 give words of length qbα−1 sharing P_m exactly for m|K. The explicit n=44 examples for m=3 and 4 refute the earlier spectrum conjecture. The conjectured minimum n_min(m)=6m+5 for m≥3 is still open; verified finite minima are 23, 29 and 35 for m=3, 4 and 5, respectively. The reported exhaustive census extends through n=38 for m=3 and 4, n=35 for m=5 and n=36 for m=6. No new exhaustive census was performed here.
+- [Arithmetic exclusion and binary autocorrelation](KATZ_NOTE.md): a primitive-root irreducibility criterion gives unequivocal prime lengths in the sense of Katz–Rahman–Ward. Its consequence of infinitely many unequivocal lengths is conditional on the relevant generalized Riemann hypothesis, not an unconditional solution or a priority claim.
 
-## Reproduction
+## Applications and completed exploration
 
-`python code/check_catalog.py` uses only Python standard library. It checks 103 catalogues, 352 words (including repetitions across different parameter choices), 51,104 complete window histograms, 624 pair first-difference identities, 7,424 pair/modulus tests and 1,312 direct substring count comparisons. This is a parameter-family check, not an exhaustive census of arbitrary words.
+See [applications overview](APPLICATIONS.md) for precise models, results, limitations, and original reproducibility archives. The ABC connection identifies P_3 with ideal kinematic diffraction of finite close-packed stacks, and cyclic P_3 with periodic polytypes (with the stated mirror convention). Distinguish inherited homometry from purely modular homometry. Mardix and Zobetz are essential prior art; the latter already constructs homometric n-tuples. Whether the particular purely modular mechanism is new remains open.
 
-`python code/check_extension.py` (NumPy) reproduces the previous q-group checks. The outputs in results/ are retained for comparison. `sha256sum -c SHA256SUMS` verifies this snapshot.
+The optical notes derive identical intensity rows and mutually orthogonal indexed phase states, selective readout, digit dephasing, stationary channels and a finite-stack bound. These are mathematical constructions under restricted access and exact hiding, not evidence that conventional X-ray diffraction provides independent layer modes. The stationary branch is closed for now. Ravy (2013) is prior art on coherent-beam discrimination of homometric structures. No new physical law, experiment or general advantage over direct geometry is claimed.
 
-## Historical files — important
+## Reproduction and history
 
-- `archive/claude-preprint-v0.1-superseded.zip`: supplied English preprint, original code and data, draft email to Katz, and citation metadata. All 37 manifest entries verified; the separately supplied PDF is byte-identical to the included PDF. The formal 313-term identity and 720-case converse script were rerun successfully. The preprint is superseded as to its exact-spectrum conjecture, conditional converse, and scope. DO NOT submit the historical email or preprint unchanged. Its Whitehead correction and added census results are retained.
-- `archive/chatgpt-v0.1-extended-W.zip`: previous consolidated proof, code, historical archives; all 8 manifest entries verified. The older exact-spectrum conjecture is refuted, not merely weakened.
-- No historical files have been rewritten. The numerical results are exact integer counts for their stated domains.
+Run `python code/check_catalog.py` (standard library) and `python code/check_extension.py` (NumPy). They check constructed parameter families, not all binary words. The previous catalogue check comprises 103 catalogues, 352 words counting repeats, 51,104 complete histograms, 624 first-difference identities, 7,424 pair/modulus tests and 1,312 direct substring count comparisons. The q-group check covers 486 parameter choices and 46,170 window lengths. Retained outputs are in `results/`.
+
+The original application ZIPs in `archive/` contain proofs, source and results; see APPLICATIONS.md for extraction and commands. The stationary coherence cross-check is also directly runnable as `OPENBLAS_NUM_THREADS=1 python applications/audit/audit_stat.py`. The archived audit output was reproduced exactly. Run `sha256sum -c SHA256SUMS` from the repository root to verify this snapshot.
+
+The two historical modular ZIPs are unchanged. `archive/claude-preprint-v0.1-superseded.zip` contains an outdated preprint and email draft: do not submit either unchanged. Its old exact-spectrum conjecture is refuted, and its conditional converse has been replaced by a proof. Whitehead's 1978 prior art invalidates the previously suggested novelty of particular binary composite lengths. The archive preserves provenance, not current claims.
 
 ## Next priorities
 
-Prove or refute the minimum conjecture, test whether the extended sufficient set is close to the true spectrum without asserting a new necessity prematurely, and seek expert feedback on the catalogue theorem and relevant prior art. The companion [cosmological-homometry](https://github.com/sgarcia87/cosmological-homometry) repository studies inverse problems for prescribed FLRW backgrounds; its transfer identities are not consequences of the modular catalogue theorem. The two projects remain separate. The new proof uses standard reciprocal factorization and mixed-radix interleaving; priority is open. The non-conformal cosmological check was prepared separately in the previous iteration and is not included in this repository.
+Consolidate a mathematical preprint centred on the catalogue, q-group extension, first-difference/converse and arithmetic criterion. Seek expert feedback on the binary autocorrelation note; obtain full texts of Mardix (1990), Zobetz (1994), and relevant predecessors before claiming originality in polytypes. Leave the minimum conjecture explicitly open. Do not equate AI-assisted checks with human peer review.
+
+The companion [cosmological-homometry](https://github.com/sgarcia87/cosmological-homometry) repository concerns a different inverse problem for prescribed FLRW backgrounds. Its transfer theorems are not consequences of this modular construction; its physical restrictions and separate history remain unchanged.

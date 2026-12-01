@@ -1,6 +1,6 @@
 # Modular homometry — working consolidation v0.1 (2026-12-01)
 
-Research direction: Sergi Garcia Mecinas; derivations, computations and review assisted by ChatGPT and Claude. No human peer review or priority established. No license selected. The proposed public repository is `modular-homometry`; this archive is prepared for review, not yet pushed.
+Research direction: Sergi Garcia Mecinas; derivations, computations and review assisted by ChatGPT and Claude. No human peer review or priority established. No license selected. Historical working note retained in the public `modular-homometry` repository; census range corrected in v0.3.
 
 ## Result in this version: the exact-spectrum conjecture is false
 
@@ -63,7 +63,7 @@ If a prime p divides m and N=n+1 is prime ℓ≠p with multiplicative order ord_
 
 ## Previous evidence and priorities
 
-The original analytic bounds are 2m+6≤n_min(m)≤6m+5 for m≥3 (see archived strengthened-bound proof). Exact computed minima 23,29,35 for m=3,4,5 were independently reproduced by Claude. Latest supplied Claude census has m=3 through 38, m=4 through 36, m=5 through 35, m=6 through 36; the previous finite spectrum observations remain valid, not the global conjecture. The newer exact minimum for m=6 is still unknown (37≤n_min(6)≤41 according to the supplied c6 range; see W note). No new exhaustive census of all binary words was conducted in this iteration. Uniqueness at known minima is modulo reversal, exchange and simultaneous complement.
+The original analytic bounds are 2m+6≤n_min(m)≤6m+5 for m≥3 (see archived strengthened-bound proof). Exact computed minima 23,29,35 for m=3,4,5 were independently reproduced by Claude. Latest supplied Claude census has m=3 through 38, m=4 through 38, m=5 through 35, m=6 through 36; the previous finite spectrum observations remain valid, not the global conjecture. The newer exact minimum for m=6 is still unknown (37≤n_min(6)≤41 according to the supplied c6 range; see W note). No new exhaustive census of all binary words was conducted in this iteration. Uniqueness at known minima is modulo reversal, exchange and simultaneous complement.
 
 Reproduce new checks: `python code/check_extension.py` (NumPy). 486 parameter combinations and 46,170 complete window-length tests, plus ten even-length witnesses verified by direct substring counting. These are exact checks of a family, not a census of all binary words. Files in archive/ are unchanged previous ZIP snapshots; their historical conjectures are retained for provenance and are superseded where indicated above. The new result and arithmetic criterion await independent audit. Bibliographic priority not established.
 
