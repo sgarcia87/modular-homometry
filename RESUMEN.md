@@ -1,0 +1,5 @@
+# Resumen de la versión 0.2
+
+El resultado nuevo es una familia de 2^r palabras de longitud 2(m+1)3^r−1 con observaciones módulo m idénticas y composiciones completas distintas dos a dos. La construcción en base mixta permite determinar exactamente el primer tamaño de ventana que diferencia dos miembros y todos los módulos que los confunden. En particular la jerarquía de fibras depende de la divisibilidad de K por los productos acumulados de las bases. La demostración está en CATALOGUE_THEOREM.md.
+
+La familia W de Claude es un caso particular, con recíproco demostrado. Se conserva además la extensión a q grupos que produce longitudes pares y refuta la conjetura de espectro exacto del preprint anterior. La conjetura de longitud mínima 6m+5 sigue abierta; no se ha ampliado el censo exhaustivo. El preprint y el correo anteriores están archivados por trazabilidad, no deben enviarse tal cual. La revisión de Whitehead elimina la pretendida aportación binaria. La originalidad y revisión humana siguen pendientes.

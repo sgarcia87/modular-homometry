@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this working snapshot if referring to its results."
+title: "Modular homometry of binary words: exact constructions and resolution hierarchies"
+authors:
+  - family-names: "Garcia Mecinas"
+    given-names: "Sergi"
+version: "0.2-draft"
+date-released: 2026-12-01
+type: software

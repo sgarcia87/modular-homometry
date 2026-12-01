@@ -1,0 +1,11 @@
+cc32738ddb8de160a8f901bbfc74fb37aed1190737d06ba845a3ae595e935436  ./CATALOGUE_THEOREM.md
+522eed26dd837dbadeedd0a743cad4034f70c579c5ecce4271a3e6268dbb145e  ./CITATION.cff
+8fdc86222346c0e9e36ac24e0f92cfa80ab655827e521511e819d209921a2667  ./EXTENDED_W.md
+230804bdc44401a65db0ee38bd662b9f0587f671b70317fee8e066ff4cfc8770  ./README.md
+61d6ba8c09ec8aa4151f4289b636292a846a8cd744993eccbffa6c28693e50c6  ./RESUMEN.md
+cbb02dc2fcf57be61ce35251b2298b1dd3578c72cecd9044848393d56e7972ba  ./archive/chatgpt-v0.1-extended-W.zip
+8125824adff70d2fafaad5fa0fa230ec61e19b7f891b55a6a98b4fb4d33af370  ./archive/claude-preprint-v0.1-superseded.zip
+2e78e15ba3b6d6202988037f333af93c998d4ddb9428bf1e37ac7483827514c6  ./code/check_catalog.py
+d1ead2f1b56b5330c5d3e44df6a853eb7d527e7753f46ae732b049ad19504171  ./code/check_extension.py
+385d79b8be3be1f7796270be7a147b409c6f8e163bf80e6ebd2b3e1ebbc941c0  ./results/catalog.json
+2972b7f006a997259f103ea6905bace4c72b398113b85419d673ac7879695691  ./results/extension.json
