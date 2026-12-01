@@ -44,3 +44,5 @@ Extract the individual ZIPs and run from their respective directories. Optical v
 No experiment on actual crystals, physical resource advantage, universal time bound, or derivation of time/gravity is claimed. T=N/Φ is bookkeeping given a detection flux, not a new physical theory. Further coherence optimization is deferred in favor of a concise mathematical preprint and independent human review. The separate cosmological-homometry model and its assumptions are unchanged.
 
 Documentation update v0.3.1: the periodic argument and complement convention above follow the corrected working manuscript v1.1. The source notes and archives remain unchanged; where their wording is less precise, use this overview. Bibliographic metadata for Fichtner, Ravy and Zobetz was checked against the publishers, not their complete restricted texts.
+
+Documentation update v0.3.2: [Observers as sections](OBSERVERS.md) formalizes the unified view from manuscript v1.2. The ideal Fourier torus and its sampled rows are mathematical observables, not a guarantee of angular access in an actual diffraction experiment. The historical notes, code and results are unchanged.

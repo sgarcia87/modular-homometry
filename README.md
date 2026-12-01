@@ -1,4 +1,4 @@
-# Modular homometry of binary words — working consolidation v0.3.1
+# Modular homometry of binary words — working consolidation v0.3.2
 
 2026-12-01 · Research direction: Sergi Garcia Mecinas · AI-assisted mathematical derivations, computations and cross-checks (ChatGPT and Claude). This is a working repository, not a peer-reviewed paper. Bibliographic priority and licensing remain open.
 
@@ -11,6 +11,10 @@ For a binary word, the profile P_m records the number of consecutive windows of 
 - [Arithmetic exclusion and binary autocorrelation](KATZ_NOTE.md): a primitive-root irreducibility criterion gives unequivocal prime lengths in the sense of Katz–Rahman–Ward. Its consequence of infinitely many unequivocal lengths is conditional on the relevant generalized Riemann hypothesis, not an unconditional solution or a priority claim.
 
 - [General lower bound](LOWER_BOUND.md): for m≥3, 2m+6≤n_min(m)≤6m+5. More generally, if non-equicomposable words share P_m for every m in a finite set M containing at least one modulus ≥3, their length is at least 2 deg(lcm_{m∈M}(y^m−1))+6. The proof is reproduced from Appendix A of the working manuscript v1.1; the upper bound follows from Extended W. The minimum conjecture remains open.
+
+## Unified observation model
+
+[Observers as sections](OBSERVERS.md) records Lemma 2.4 of working manuscript v1.2: full composition profiles correspond to the entire ideal Fourier intensity torus; modular profiles to all root-of-unity rows; for prime m a single primitive row suffices. Binary autocorrelation and finite ABC stack diffraction are particular cases (with the stated normalization and axial/mirror conventions). This is an exact Fourier-algebraic reformulation, not an additional physical law or a claim that arbitrary measurements access the torus. The catalogue divisibility and primitive-root theorems are unchanged.
 
 ## Applications and completed exploration
 
@@ -28,6 +32,6 @@ The two historical modular ZIPs are unchanged. `archive/claude-preprint-v0.1-sup
 
 ## Next priorities
 
-A consolidated English working manuscript v1.1 (10 pages) has been prepared, with the cyclic diffraction proof, the complement convention, the optical condition s|K and the general lower-bound proof. It remains an unpublished draft and is not included in this repository. Expert feedback on the binary autocorrelation criterion has been requested (the project owner reports having contacted Katz); no response is documented here. Obtain full texts of Mardix (1990), Fichtner (1986) and Zobetz (1994) before making any novelty claim for polytypes. Human review and licensing remain pending. The minimum conjecture is open. No new census or experiment was performed in this documentation revision.
+A consolidated English working manuscript v1.2 (11 pages) has been prepared. Compared with v1.1 it adds the unified observer table and Lemma 2.4; the earlier cyclic diffraction proof, complement convention, optical condition s|K and lower-bound proof are unchanged. It remains an unpublished draft and is not included in this repository. Expert feedback on the binary autocorrelation criterion has been requested (the project owner reports having contacted Katz); no response is documented here. Obtain full texts of Mardix (1990), Fichtner (1986) and Zobetz (1994) before making any novelty claim for polytypes. Human review and licensing remain pending. The minimum conjecture is open. No new census or experiment was performed in this documentation revision.
 
 The companion [cosmological-homometry](https://github.com/sgarcia87/cosmological-homometry) repository concerns a different inverse problem for prescribed FLRW backgrounds. Its transfer theorems are not consequences of this modular construction; its physical restrictions and separate history remain unchanged.
