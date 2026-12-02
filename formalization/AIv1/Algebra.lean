@@ -34,7 +34,8 @@ theorem obstruction_iff (m k : ℕ) (hm : 2 ≤ m) :
     have hk' : 0 ≠ k % m := Ne.symm hk
     have hzero := h 0
     by_cases hh : 0 = (k+1) % m
-    · norm_num [obstruction, impulse, h1, hk', hh] at hzero
+    · have hlast : (k+1) % m = 0 := hh.symm
+      norm_num [obstruction, impulse, h1, hk', hlast] at hzero
     · norm_num [obstruction, impulse, h1, hk', hh] at hzero
   · intro hd r
     have hk : k % m = 0 := Nat.mod_eq_zero_of_dvd hd
