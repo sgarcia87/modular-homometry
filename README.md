@@ -1,6 +1,6 @@
 # Modular homometry of binary words — working consolidation v0.3.3
 
-2026-12-02 · Research direction: Sergi Garcia Mecinas · AI-assisted mathematical derivations, computations and cross-checks (ChatGPT and Claude). This is a working repository, not a peer-reviewed paper. Bibliographic priority and licensing remain open.
+2026-12-02 · Research direction: Sergi Garcia Mecinas · AI-assisted mathematical derivations, computations and cross-checks (ChatGPT and Claude). This is a working repository, not a peer-reviewed paper. Bibliographic priority remains open. No general open-source license is granted.
 
 ## Mathematical core
 
@@ -32,7 +32,7 @@ The two historical modular ZIPs are unchanged. `archive/claude-preprint-v0.1-sup
 
 ## Next priorities
 
-A consolidated English working manuscript v1.2 (11 pages) has been prepared. Compared with v1.1 it adds the unified observer table and Lemma 2.4; the earlier cyclic diffraction proof, complement convention, optical condition s|K and lower-bound proof are unchanged. It remains an unpublished draft and is not included in this repository. Expert feedback on the binary autocorrelation criterion has been requested (the project owner reports having contacted Katz); no response is documented here. Obtain full texts of Mardix (1990), Fichtner (1986) and Zobetz (1994) before making any novelty claim for polytypes. Human review and licensing remain pending. The minimum conjecture is open. No new census or experiment was performed in this documentation revision.
+A consolidated English working manuscript v1.2 (11 pages) has been prepared. Compared with v1.1 it adds the unified observer table and Lemma 2.4; the earlier cyclic diffraction proof, complement convention, optical condition s|K and lower-bound proof are unchanged. It remains an unpublished draft and is not included in this repository. Expert feedback on the binary autocorrelation criterion has been requested (the project owner reports having contacted Katz); no response is documented here. Obtain full texts of Mardix (1990), Fichtner (1986) and Zobetz (1994) before making any novelty claim for polytypes. Human review remains pending. The minimum conjecture is open. No new census or experiment was performed in this documentation revision.
 
 The companion [cosmological-homometry](https://github.com/sgarcia87/cosmological-homometry) repository concerns a different inverse problem for prescribed FLRW backgrounds. Its transfer theorems are not consequences of this modular construction; its physical restrictions and separate history remain unchanged.
 
@@ -42,3 +42,7 @@ The companion [cosmological-homometry](https://github.com/sgarcia87/cosmological
 - [Spectral detection horizons](https://github.com/sgarcia87/spectral-detection-horizons): a separate conditional Toeplitz problem motivated by Riemann-zeta zero ordinates. It does not establish RH and is not a consequence of modular homometry.
 
 This documentation-only revision adds cross-references; it changes no theorem, conjecture, source code, numerical result or physical claim in the modular project.
+
+## Copyright and reuse
+
+**All rights reserved.** See [LICENSE.md](LICENSE.md) for the rights notice, third-party and legal exceptions, and the absence of a general reuse license. Academic citation is welcome; this is a public research repository, not a grant of open-source rights.
