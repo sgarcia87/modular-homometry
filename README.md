@@ -1,6 +1,6 @@
-# Modular homometry of binary words — working consolidation v0.3.3
+# Modular homometry of binary words — working consolidation v0.3.4
 
-2026-12-02 · Research direction: Sergi Garcia Mecinas · AI-assisted mathematical derivations, computations and cross-checks (ChatGPT and Claude). This is a working repository, not a peer-reviewed paper. Bibliographic priority remains open. No general open-source license is granted.
+2026-12-04 · Research direction: Sergi Garcia Mecinas · AI-assisted mathematical derivations, computations and cross-checks (ChatGPT and Claude). This is a working repository, not a peer-reviewed paper. Bibliographic priority remains open. No general open-source license is granted.
 
 ## Mathematical core
 
@@ -28,11 +28,11 @@ Run `python code/check_catalog.py` (standard library) and `python code/check_ext
 
 The original application ZIPs in `archive/` contain proofs, source and results; see APPLICATIONS.md for extraction and commands. The stationary coherence cross-check is also directly runnable as `OPENBLAS_NUM_THREADS=1 python applications/audit/audit_stat.py`. The archived audit output was reproduced exactly. Run `sha256sum -c SHA256SUMS` from the repository root to verify this snapshot.
 
-The two historical modular ZIPs are unchanged. `archive/claude-preprint-v0.1-superseded.zip` contains an outdated preprint and email draft: do not submit either unchanged. Its old exact-spectrum conjecture is refuted, and its conditional converse has been replaced by a proof. Whitehead's 1978 prior art invalidates the previously suggested novelty of particular binary composite lengths. The archive preserves provenance, not current claims.
+The earlier exact-spectrum conjecture is refuted, and its conditional converse has been replaced by a proof. Whitehead's 1978 prior art invalidates the previously suggested novelty of particular binary composite lengths. The current mathematical notes determine the scope of the claims.
 
 ## Next priorities
 
-A consolidated English working manuscript v1.2 (11 pages) has been prepared. Compared with v1.1 it adds the unified observer table and Lemma 2.4; the earlier cyclic diffraction proof, complement convention, optical condition s|K and lower-bound proof are unchanged. It remains an unpublished draft and is not included in this repository. Expert feedback on the binary autocorrelation criterion has been requested (the project owner reports having contacted Katz); no response is documented here. Obtain full texts of Mardix (1990), Fichtner (1986) and Zobetz (1994) before making any novelty claim for polytypes. Human review remains pending. The minimum conjecture is open. No new census or experiment was performed in this documentation revision.
+A consolidated English working manuscript v1.2 (11 pages) has been prepared. Compared with v1.1 it adds the unified observer table and Lemma 2.4; the earlier cyclic diffraction proof, complement convention, optical condition s|K and lower-bound proof are unchanged. It remains an unpublished draft and is not included in this repository. Obtain full texts of Mardix (1990), Fichtner (1986) and Zobetz (1994) before making any novelty claim for polytypes. Human review remains pending. The minimum conjecture is open.
 
 The companion [cosmological-homometry](https://github.com/sgarcia87/cosmological-homometry) repository concerns a different inverse problem for prescribed FLRW backgrounds. Its transfer theorems are not consequences of this modular construction; its physical restrictions and separate history remain unchanged.
 
@@ -42,6 +42,10 @@ The companion [cosmological-homometry](https://github.com/sgarcia87/cosmological
 - [Spectral detection horizons](https://github.com/sgarcia87/spectral-detection-horizons): a separate conditional Toeplitz problem motivated by Riemann-zeta zero ordinates. It does not establish RH and is not a consequence of modular homometry.
 
 This documentation-only revision adds cross-references; it changes no theorem, conjecture, source code, numerical result or physical claim in the modular project.
+
+## Ideal a/4 stacking models (v0.3.4)
+
+[Stationary two-neighbour and interleaved three-neighbour models](applications/06-quarter-shift-homometry.md) gives a direct proof of the parameter reflection (r,delta) -> (r,-delta) for a symmetric repeat/alternate Markov chain at ideal quarter translations. It also gives an independent period-12 cyclic example and an exact first-order sensitivity formula for deviations from the ideal shift. The work concerns an ideal correlation observer, not a fit to measured crystal data. The two-neighbour homometry and its breaking under desymmetrization have published antecedents in B. Stöger, Acta Cryst. A80 (2024), e595; no claim of priority for them is made. The core modular theorems are unchanged.
 
 ## Copyright and reuse
 

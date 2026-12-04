@@ -24,4 +24,4 @@ Hooley's 1967 result implies Artin's primitive root conjecture under the appropr
 - C. Hooley, On Artin's conjecture, J. Reine Angew. Math. 225 (1967), 209–220.
 - Standard finite-field cyclotomic irreducibility criterion and Gauss's lemma.
 
-The historical email in archive/claude-preprint-v0.1-superseded.zip is not current and must not be sent unchanged. The project owner reports having contacted Katz with the observation. No reply is documented here. Private correspondence is not included. The criterion remains sufficient, not necessary: lengths 7 and 23 are unequivocal in the published table without meeting it. The consolidated manuscript v1.1 remains a working draft.
+The criterion remains sufficient, not necessary: lengths 7 and 23 are unequivocal in the published table without meeting it. The consolidated manuscript v1.1 remains a working draft.

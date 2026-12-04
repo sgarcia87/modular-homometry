@@ -1,6 +1,6 @@
 # Modular homometry — working consolidation v0.1 (2026-12-01)
 
-Research direction: Sergi Garcia Mecinas; derivations, computations and review assisted by ChatGPT and Claude. No human peer review or priority established. No license selected. Historical working note retained in the public `modular-homometry` repository; census range corrected in v0.3.
+Research direction: Sergi Garcia Mecinas; derivations, computations and review assisted by ChatGPT and Claude. No human peer review or priority established. No general open-source license is granted; see LICENSE.md. Historical working note retained in the public `modular-homometry` repository; census range corrected in v0.3.
 
 ## Result in this version: the exact-spectrum conjecture is false
 
