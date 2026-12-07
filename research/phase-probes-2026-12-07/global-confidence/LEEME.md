@@ -1,6 +1,6 @@
 # Selector global de sondas con confianza conjunta
 
-2026-12-07 · Dirección: Sergi Garcia Mecinas; investigación asistida por ChatGPT y Dot.
+2026-12-07 · Dirección: Sergi Garcia Mecinas; investigación asistida por herramientas de IA.
 
 Extensión experimental del selector de sondas de fase. Conserva los modos
 deterministas de incertidumbre acotada y añade modos gaussianos fijo y adaptativo.

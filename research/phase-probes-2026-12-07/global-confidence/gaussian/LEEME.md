@@ -1,10 +1,10 @@
 # Selector de sondas a igual confianza: energía gaussiana conjunta
 
-7 diciembre 2026. Investigación dirigida por Sergi Garcia Mecinas, asistida por ChatGPT y Dot. Prototipo separado del selector acotado y de IAMath. No se ha modificado GitHub ni Zenodo.
+7 diciembre 2026. Investigación dirigida por Sergi Garcia Mecinas, asistida por herramientas de IA. Prototipo separado del selector acotado y de IAMath. No se ha modificado GitHub ni Zenodo.
 
 ## Fuente y alcance
 
-`dot_original.zip` conserva el ZIP recibido: tres hashes verificados, 1.200 controles reproducidos y coincidencia del JSON (tras serializar tuplas como listas). Contiene el modelo de errores complejos acotados, no el código ni los datos de las 420.000 simulaciones gaussianas mencionadas en el mensaje posterior. La extensión de discos gaussianos se reconstruyó usando cobertura conjunta independiente 0,99; reproduce los presupuestos mencionados por Dot.
+El archivo original del paquete reproducible conserva el ZIP recibido: tres hashes verificados, 1.200 controles reproducidos y coincidencia del JSON (tras serializar tuplas como listas). Contiene el modelo de errores complejos acotados, no el código ni los datos de las 420.000 simulaciones gaussianas mencionadas en el mensaje posterior. La extensión de discos gaussianos se reconstruyó usando cobertura conjunta independiente 0,99; reproduce los presupuestos de la comparación anterior.
 
 Este trabajo supone medias complejas con fase y amplitud constantes durante cada lectura, errores gaussianos isotrópicos independientes por componente, por rama y por repetición, desviación típica conocida, amplitudes positivas conocidas, fases nominales conocidas y deriva diferencial determinista acotada D entre ambas lecturas. Una repetición cuesta lo mismo en todas las rutas. No incluye tiempo de montaje, calibración, deriva durante las repeticiones, ruido correlacionado, estimación de parámetros o costes distintos. La confianza es condicional al modelo; no es una garantía experimental.
 
@@ -22,7 +22,7 @@ Al escribir sin²(theta)=(1-cos(2theta))/2, el máximo de la combinación de cos
 
 E = (S - sqrt(S² - 4 w_1 w_2 sin² H))/2, S=w_1+w_2.
 
-El error de clasificación está contenido en el evento energía >=E, cuya probabilidad es <=exp(-E/2)(1+E/2), cola chi-cuadrado de cuatro grados de libertad. El umbral conservador Q4=13,277 garantiza riesgo <0,01. Para ramas iguales y reparto continuo equilibrado E=N(A_B/sigma)^2 sin²(H/2). Con los discos independientes usados para reconstruir el resultado posterior de Dot se requiere 2*(-2 ln(1-sqrt(0,99)))=21,18323 en lugar de Q4. Reducción aproximada del 37,3 %.
+El error de clasificación está contenido en el evento energía >=E, cuya probabilidad es <=exp(-E/2)(1+E/2), cola chi-cuadrado de cuatro grados de libertad. El umbral conservador Q4=13,277 garantiza riesgo <0,01. Para ramas iguales y reparto continuo equilibrado E=N(A_B/sigma)^2 sin²(H/2). Con los discos independientes usados para reconstruir la comparación gaussiana anterior se requiere 2*(-2 ln(1-sqrt(0,99)))=21,18323 en lugar de Q4. Reducción aproximada del 37,3 %.
 
 La condición E>=Q4 es equivalente a S>=2Q4 y w_1 w_2 sin²H>=Q4(S-Q4). Usamos una cota racional inferior de sin²H y el umbral racional conservador; por tanto la condición comprobada implica la matemática. Para N fijo, la segunda desigualdad tiene un margen cuadrático cóncavo en N_1. Su vértice, restringido al intervalo entero que satisface la primera desigualdad, da el mejor reparto. Basta comparar los dos enteros vecinos. La factibilidad es monótona en N porque aumentar cualquiera de los pesos no reduce E. Búsqueda binaria del primer presupuesto viable. Es óptimo para este criterio suficiente, no para el verdadero riesgo gaussiano ni para estrategias mixtas/adaptativas.
 
@@ -36,9 +36,9 @@ La cota de pi usa la identidad de Machin pi=16 atan(1/5)-4 atan(1/239), mediante
 
 ## Comparación (r=0,65, sigma=1)
 
-Las columnas de Dot gaussiano se reconstruyen matemáticamente, no se afirma haber repetido sus 420.000 simulaciones. `directa proyección` y `puente conjunto` son presupuestos conservadores suficientes diferentes; gana el menor de los dos, no necesariamente la ruta de mínimo riesgo verdadero. 
+Las columnas de la comparación gaussiana inicial se reconstruyen matemáticamente, no se afirma haber repetido sus 420.000 simulaciones. `directa proyección` y `puente conjunto` son presupuestos conservadores suficientes diferentes; gana el menor de los dos, no necesariamente la ruta de mínimo riesgo verdadero. 
 
-| m | t | deriva | Directa radial Dot | Puente discos | Directa proyección | Puente conjunto | Elección nueva |
+| m | t | deriva | Directa radial inicial | Puente discos | Directa proyección | Puente conjunto | Elección nueva |
 |---:|---:|---:|---:|---:|---:|---:|---|
 | 2 | 0.65 | 0° | 1620 | 1330 | 955 | 834 | puente |
 | 2 | 0.65 | 5° | 1620 | 1457 | 955 | 913 | puente |
@@ -61,7 +61,7 @@ Las columnas de Dot gaussiano se reconstruyen matemáticamente, no se afirma hab
 
 ## Validación
 
-- 1.200 controles de Dot reproducidos.
+- 1.200 controles originales reproducidos.
 - 1.200 repartos enteros aleatorios contrastados con enumeración exhaustiva.
 - 600 distancias geométricas contrastadas con minimización escalar y extremos; máximo error relativo numérico en resultados.
 - 200 presupuestos contrastados con enumeración de todos los costes y repartos.
