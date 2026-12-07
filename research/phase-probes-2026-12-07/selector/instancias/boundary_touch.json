@@ -1,0 +1,57 @@
+{
+  "mode": "fixed",
+  "model": {
+    "T": 360,
+    "nodes": [
+      "ref",
+      "a@1",
+      "a@2"
+    ],
+    "hypotheses": [
+      "H0",
+      "H1"
+    ],
+    "drift": [
+      [
+        1,
+        2,
+        10
+      ]
+    ],
+    "setups": [],
+    "probes": [
+      {
+        "name": "first",
+        "u": 1,
+        "v": 0,
+        "phase": [
+          0,
+          0
+        ],
+        "setup": [],
+        "levels": [
+          {
+            "cost": 1,
+            "radius": 40
+          }
+        ]
+      },
+      {
+        "name": "second",
+        "u": 0,
+        "v": 2,
+        "phase": [
+          0,
+          180
+        ],
+        "setup": [],
+        "levels": [
+          {
+            "cost": 1,
+            "radius": 40
+          }
+        ]
+      }
+    ]
+  }
+}

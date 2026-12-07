@@ -1,0 +1,84 @@
+{
+  "mode": "adaptive",
+  "bins": 6,
+  "model": {
+    "T": 24,
+    "nodes": [
+      "ref",
+      "2",
+      "5"
+    ],
+    "hypotheses": [
+      "H0",
+      "H1"
+    ],
+    "drift": [],
+    "setups": [],
+    "probes": [
+      {
+        "name": "2+0=1+1",
+        "u": 0,
+        "v": 1,
+        "phase": [
+          0,
+          0
+        ],
+        "setup": [],
+        "levels": [
+          {
+            "cost": 1,
+            "radius": 1
+          }
+        ]
+      },
+      {
+        "name": "5+0=2+3",
+        "u": 1,
+        "v": 2,
+        "phase": [
+          0,
+          12
+        ],
+        "setup": [],
+        "levels": [
+          {
+            "cost": 1,
+            "radius": 1
+          }
+        ]
+      },
+      {
+        "name": "3+3=5+1",
+        "u": 2,
+        "v": 0,
+        "phase": [
+          0,
+          0
+        ],
+        "setup": [],
+        "levels": [
+          {
+            "cost": 1,
+            "radius": 1
+          }
+        ]
+      },
+      {
+        "name": "0+0+3=1+1+1",
+        "u": 0,
+        "v": 0,
+        "phase": [
+          0,
+          12
+        ],
+        "setup": [],
+        "levels": [
+          {
+            "cost": 4,
+            "radius": 1
+          }
+        ]
+      }
+    ]
+  }
+}

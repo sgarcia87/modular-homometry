@@ -1,0 +1,82 @@
+{
+  "mode": "fixed",
+  "model": {
+    "T": 360,
+    "nodes": [
+      "ref",
+      "13"
+    ],
+    "hypotheses": [
+      "H0",
+      "H1",
+      "H2"
+    ],
+    "drift": [],
+    "setups": [],
+    "probes": [
+      {
+        "name": "directa",
+        "u": 0,
+        "v": 0,
+        "phase": [
+          0,
+          120,
+          240
+        ],
+        "setup": [],
+        "levels": [
+          {
+            "cost": 6,
+            "radius": 65
+          },
+          {
+            "cost": 13,
+            "radius": 40
+          }
+        ]
+      },
+      {
+        "name": "5+8=0+13",
+        "u": 1,
+        "v": 0,
+        "phase": [
+          0,
+          120,
+          240
+        ],
+        "setup": [],
+        "levels": [
+          {
+            "cost": 4,
+            "radius": 30
+          },
+          {
+            "cost": 7,
+            "radius": 18
+          }
+        ]
+      },
+      {
+        "name": "13+16=0+29",
+        "u": 0,
+        "v": 1,
+        "phase": [
+          0,
+          0,
+          0
+        ],
+        "setup": [],
+        "levels": [
+          {
+            "cost": 4,
+            "radius": 30
+          },
+          {
+            "cost": 7,
+            "radius": 18
+          }
+        ]
+      }
+    ]
+  }
+}

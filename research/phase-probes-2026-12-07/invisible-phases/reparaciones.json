@@ -1,0 +1,635 @@
+{
+  "two": {
+    "rank": 8,
+    "factors": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "index": 2
+  },
+  "three": {
+    "rank": 8,
+    "factors": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "index": 1
+  },
+  "frequency": [
+    0,
+    8,
+    13,
+    18,
+    21,
+    25,
+    27,
+    36,
+    41,
+    42
+  ],
+  "checks": [
+    {
+      "auxiliary": 1,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        -1,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        -1
+      ]
+    },
+    {
+      "auxiliary": 2,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 3,
+      "old_index": 2,
+      "all_index": 2,
+      "witness": null
+    },
+    {
+      "auxiliary": 4,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 5,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        2,
+        0
+      ]
+    },
+    {
+      "auxiliary": 6,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        1,
+        0,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 7,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        1,
+        0,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 9,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        1,
+        0,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 10,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 11,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        -1,
+        1,
+        0,
+        -1,
+        1,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 12,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        1,
+        0,
+        -1,
+        -2,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 14,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        1,
+        0,
+        -1,
+        -2,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 15,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        -1,
+        1,
+        0,
+        -1,
+        1,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 16,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        1,
+        0,
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "auxiliary": 17,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        1,
+        -2,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 19,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        1,
+        1,
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 20,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        1,
+        0,
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "auxiliary": 22,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        0,
+        1,
+        -2,
+        1,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 23,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        1,
+        0,
+        0,
+        -2,
+        1,
+        -1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 24,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        1,
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "auxiliary": 26,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        -1,
+        2,
+        -1
+      ]
+    },
+    {
+      "auxiliary": 28,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        1,
+        0,
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "auxiliary": 29,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        1,
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        -1,
+        1
+      ]
+    },
+    {
+      "auxiliary": 30,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        0,
+        1,
+        -2,
+        1,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 31,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        1,
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "auxiliary": 32,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        1,
+        0,
+        -1,
+        -1,
+        1,
+        0,
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "auxiliary": 33,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        2,
+        -2,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "auxiliary": 34,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        0,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "auxiliary": 35,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        -1,
+        2,
+        0,
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "auxiliary": 37,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        1,
+        0,
+        0,
+        -1,
+        1
+      ]
+    },
+    {
+      "auxiliary": 38,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        -1,
+        0,
+        -1,
+        2,
+        1,
+        0,
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "auxiliary": 39,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        0,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "auxiliary": 40,
+      "old_index": 1,
+      "all_index": 1,
+      "witness": [
+        0,
+        1,
+        0,
+        0,
+        -2,
+        1,
+        -1,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "bridge16": [
+    [
+      -1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      1
+    ],
+    [
+      -2,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0
+    ]
+  ]
+}

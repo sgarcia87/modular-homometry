@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "request_sha256": "97a9a50845c68527c05a56ca6837a27eb9ecbb249e22e02e5a4f35328f676f1b",
+  "mode": "fixed",
+  "proof": {
+    "status": "optimal",
+    "cost": 3,
+    "plan": [
+      1,
+      1,
+      1
+    ],
+    "upper": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "refutation": {
+          "all_lifts": [
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            },
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "refutation": {
+          "all_lifts": [
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            },
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "pair": [
+          0,
+          3
+        ],
+        "refutation": {
+          "all_lifts": [
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            },
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "refutation": {
+          "all_lifts": [
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            },
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "refutation": {
+          "all_lifts": [
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            },
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "refutation": {
+          "all_lifts": [
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            },
+            {
+              "negative_cycle": [
+                [
+                  0,
+                  0,
+                  -10
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "lower": [
+      {
+        "plan": [
+          0,
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "witness": [
+          0
+        ]
+      },
+      {
+        "plan": [
+          0,
+          0,
+          1
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "witness": [
+          0
+        ]
+      },
+      {
+        "plan": [
+          0,
+          1,
+          0
+        ],
+        "pair": [
+          0,
+          2
+        ],
+        "witness": [
+          0
+        ]
+      },
+      {
+        "plan": [
+          1,
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "witness": [
+          0
+        ]
+      },
+      {
+        "plan": [
+          0,
+          1,
+          1
+        ],
+        "pair": [
+          0,
+          2
+        ],
+        "witness": [
+          0
+        ]
+      },
+      {
+        "plan": [
+          1,
+          0,
+          1
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "witness": [
+          0
+        ]
+      },
+      {
+        "plan": [
+          1,
+          1,
+          0
+        ],
+        "pair": [
+          2,
+          3
+        ],
+        "witness": [
+          0
+        ]
+      }
+    ],
+    "examined": 8
+  }
+}

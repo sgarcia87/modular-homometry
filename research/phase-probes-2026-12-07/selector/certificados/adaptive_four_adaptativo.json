@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "request_sha256": "cb55ba717dd871e575ebe476c9ff985c8fc87b85f2337d3edd5a448f860a7a07",
+  "mode": "adaptive",
+  "proof": {
+    "status": "optimal",
+    "cost": 2,
+    "upper": {
+      "action": [
+        0,
+        1
+      ],
+      "branches": [
+        {
+          "bin": 0,
+          "next": {
+            "action": [
+              1,
+              1
+            ],
+            "branches": [
+              {
+                "bin": 0,
+                "next": {
+                  "label": 0
+                }
+              },
+              {
+                "bin": 2,
+                "next": {
+                  "label": 1
+                }
+              },
+              {
+                "bin": 3,
+                "next": {
+                  "label": 1
+                }
+              },
+              {
+                "bin": 5,
+                "next": {
+                  "label": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "bin": 2,
+          "next": {
+            "action": [
+              2,
+              1
+            ],
+            "branches": [
+              {
+                "bin": 0,
+                "next": {
+                  "label": 2
+                }
+              },
+              {
+                "bin": 2,
+                "next": {
+                  "label": 3
+                }
+              },
+              {
+                "bin": 3,
+                "next": {
+                  "label": 3
+                }
+              },
+              {
+                "bin": 5,
+                "next": {
+                  "label": 2
+                }
+              }
+            ]
+          }
+        },
+        {
+          "bin": 3,
+          "next": {
+            "action": [
+              2,
+              1
+            ],
+            "branches": [
+              {
+                "bin": 0,
+                "next": {
+                  "label": 2
+                }
+              },
+              {
+                "bin": 2,
+                "next": {
+                  "label": 3
+                }
+              },
+              {
+                "bin": 3,
+                "next": {
+                  "label": 3
+                }
+              },
+              {
+                "bin": 5,
+                "next": {
+                  "label": 2
+                }
+              }
+            ]
+          }
+        },
+        {
+          "bin": 5,
+          "next": {
+            "action": [
+              1,
+              1
+            ],
+            "branches": [
+              {
+                "bin": 0,
+                "next": {
+                  "label": 0
+                }
+              },
+              {
+                "bin": 2,
+                "next": {
+                  "label": 1
+                }
+              },
+              {
+                "bin": 3,
+                "next": {
+                  "label": 1
+                }
+              },
+              {
+                "bin": 5,
+                "next": {
+                  "label": 0
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "lower": {
+      "all_actions": [
+        {
+          "action": [
+            0,
+            1
+          ],
+          "bin": 0,
+          "next": {
+            "all_actions": []
+          }
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "bin": 0,
+          "next": {
+            "all_actions": []
+          }
+        },
+        {
+          "action": [
+            2,
+            1
+          ],
+          "bin": 0,
+          "next": {
+            "all_actions": []
+          }
+        }
+      ]
+    },
+    "states": 16
+  }
+}

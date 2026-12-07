@@ -1,0 +1,52 @@
+{
+  "igual_0.30": {
+    "coste_relativo": {
+      "directa": 1.0,
+      "16": 0.0324,
+      "33": 0.0324
+    },
+    "ventaja_frente_directa": {
+      "directa": 1.0,
+      "16": 30.864197530864196,
+      "33": 30.864197530864196
+    }
+  },
+  "igual_0.80": {
+    "coste_relativo": {
+      "directa": 1.0,
+      "16": 1.6384,
+      "33": 1.6384
+    },
+    "ventaja_frente_directa": {
+      "directa": 1.0,
+      "16": 0.6103515625,
+      "33": 0.6103515625
+    }
+  },
+  "auxiliar_debil": {
+    "coste_relativo": {
+      "directa": 1.0,
+      "16": 3.24,
+      "33": 3.24
+    },
+    "ventaja_frente_directa": {
+      "directa": 1.0,
+      "16": 0.30864197530864196,
+      "33": 0.30864197530864196
+    }
+  },
+  "asimetrico": {
+    "coste_relativo": {
+      "directa": 1.0,
+      "16": 0.50765625,
+      "33": 0.27562499999999995
+    },
+    "ventaja_frente_directa": {
+      "directa": 1.0,
+      "16": 1.9698368728839641,
+      "33": 3.6281179138321997
+    }
+  },
+  "casos_ruido": 5000,
+  "casos_presupuesto": 144
+}

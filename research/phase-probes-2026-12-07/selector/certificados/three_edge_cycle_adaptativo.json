@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "request_sha256": "7937adcd2bdb232d1544a661d538b7c4e813277d67092e00ff2ea22a2d806aa8",
+  "mode": "adaptive",
+  "proof": {
+    "status": "optimal",
+    "cost": 4,
+    "upper": {
+      "action": [
+        3,
+        1
+      ],
+      "branches": [
+        {
+          "bin": 0,
+          "next": {
+            "label": 0
+          }
+        },
+        {
+          "bin": 2,
+          "next": {
+            "label": 1
+          }
+        },
+        {
+          "bin": 3,
+          "next": {
+            "label": 1
+          }
+        },
+        {
+          "bin": 5,
+          "next": {
+            "label": 0
+          }
+        }
+      ]
+    },
+    "lower": {
+      "all_actions": [
+        {
+          "action": [
+            0,
+            1
+          ],
+          "bin": 0,
+          "next": {
+            "all_actions": [
+              {
+                "action": [
+                  1,
+                  1
+                ],
+                "bin": 0,
+                "next": {
+                  "all_actions": [
+                    {
+                      "action": [
+                        2,
+                        1
+                      ],
+                      "bin": 0,
+                      "next": {
+                        "all_actions": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "action": [
+                  2,
+                  1
+                ],
+                "bin": 0,
+                "next": {
+                  "all_actions": [
+                    {
+                      "action": [
+                        1,
+                        1
+                      ],
+                      "bin": 0,
+                      "next": {
+                        "all_actions": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "bin": 0,
+          "next": {
+            "all_actions": [
+              {
+                "action": [
+                  0,
+                  1
+                ],
+                "bin": 0,
+                "next": {
+                  "all_actions": [
+                    {
+                      "action": [
+                        2,
+                        1
+                      ],
+                      "bin": 0,
+                      "next": {
+                        "all_actions": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "action": [
+                  2,
+                  1
+                ],
+                "bin": 0,
+                "next": {
+                  "all_actions": [
+                    {
+                      "action": [
+                        0,
+                        1
+                      ],
+                      "bin": 0,
+                      "next": {
+                        "all_actions": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "action": [
+            2,
+            1
+          ],
+          "bin": 0,
+          "next": {
+            "all_actions": [
+              {
+                "action": [
+                  0,
+                  1
+                ],
+                "bin": 0,
+                "next": {
+                  "all_actions": [
+                    {
+                      "action": [
+                        1,
+                        1
+                      ],
+                      "bin": 0,
+                      "next": {
+                        "all_actions": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "action": [
+                  1,
+                  1
+                ],
+                "bin": 0,
+                "next": {
+                  "all_actions": [
+                    {
+                      "action": [
+                        0,
+                        1
+                      ],
+                      "bin": 0,
+                      "next": {
+                        "all_actions": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "states": 666
+  }
+}

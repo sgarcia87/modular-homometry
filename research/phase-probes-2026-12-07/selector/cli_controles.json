@@ -1,0 +1,101 @@
+{
+  "instances": [
+    {
+      "name": "adaptive_four",
+      "solve": {
+        "status": "optimal",
+        "cost": 3
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "adaptive_four_adaptativo",
+      "solve": {
+        "status": "optimal",
+        "cost": 2
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "binary_direct",
+      "solve": {
+        "status": "optimal",
+        "cost": 11
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "binary_drift16",
+      "solve": {
+        "status": "optimal",
+        "cost": 9
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "binary_stable16",
+      "solve": {
+        "status": "optimal",
+        "cost": 7
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "boundary_touch",
+      "solve": {
+        "status": "infeasible",
+        "cost": null
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "shared_reading",
+      "solve": {
+        "status": "optimal",
+        "cost": 3
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "shared_reading_adaptativo",
+      "solve": {
+        "status": "optimal",
+        "cost": 3
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "ternary_1",
+      "solve": {
+        "status": "optimal",
+        "cost": 11
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "ternary_2",
+      "solve": {
+        "status": "optimal",
+        "cost": 11
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "three_edge_cycle",
+      "solve": {
+        "status": "optimal",
+        "cost": 3
+      },
+      "verify": "VERIFIED"
+    },
+    {
+      "name": "three_edge_cycle_adaptativo",
+      "solve": {
+        "status": "optimal",
+        "cost": 4
+      },
+      "verify": "VERIFIED"
+    }
+  ],
+  "detached_certificate_rejected": true
+}

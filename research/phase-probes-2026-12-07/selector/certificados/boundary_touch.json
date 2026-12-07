@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "request_sha256": "19a6a316846426afd84d24e32e87c9805fb6aa1a7b909004ce574e0131ee7a49",
+  "mode": "fixed",
+  "proof": {
+    "status": "infeasible",
+    "lower": [
+      {
+        "plan": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "witness": [
+          0,
+          340,
+          0
+        ]
+      },
+      {
+        "plan": [
+          0,
+          1
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "witness": [
+          0,
+          100,
+          100
+        ]
+      },
+      {
+        "plan": [
+          1,
+          0
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "witness": [
+          0,
+          340,
+          0
+        ]
+      },
+      {
+        "plan": [
+          1,
+          1
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "witness": [
+          0,
+          280,
+          260
+        ]
+      }
+    ],
+    "examined": 4
+  }
+}
