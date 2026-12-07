@@ -1,0 +1,853 @@
+{
+  "bank_sha256": "050177e4785d8bd927f33642f48840f1156ae3860d2acd95b97039eb1224fcb4",
+  "counts": {
+    "bounded": 12,
+    "route": 18,
+    "new_fixed": 36,
+    "new_adaptive": 24,
+    "special": 8,
+    "mutations": 362
+  },
+  "calibration_controls": {
+    "threshold_controls": 21,
+    "split_controls": 1200,
+    "minimum_controls": 200
+  },
+  "cases": {
+    "bounded_adaptive_four": {
+      "status": "optimal",
+      "cost": 3,
+      "risk": null,
+      "confidence": null,
+      "plan": [
+        1,
+        1,
+        1
+      ]
+    },
+    "bounded_adaptive_four_adaptativo": {
+      "status": "optimal",
+      "cost": 2,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "bounded_binary_direct": {
+      "status": "optimal",
+      "cost": 11,
+      "risk": null,
+      "confidence": null,
+      "plan": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "bounded_binary_drift16": {
+      "status": "optimal",
+      "cost": 9,
+      "risk": null,
+      "confidence": null,
+      "plan": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "bounded_binary_stable16": {
+      "status": "optimal",
+      "cost": 7,
+      "risk": null,
+      "confidence": null,
+      "plan": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "bounded_boundary_touch": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "bounded_shared_reading": {
+      "status": "optimal",
+      "cost": 3,
+      "risk": null,
+      "confidence": null,
+      "plan": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "bounded_shared_reading_adaptativo": {
+      "status": "optimal",
+      "cost": 3,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "bounded_ternary_1": {
+      "status": "optimal",
+      "cost": 11,
+      "risk": null,
+      "confidence": null,
+      "plan": [
+        0,
+        1,
+        2
+      ]
+    },
+    "bounded_ternary_2": {
+      "status": "optimal",
+      "cost": 11,
+      "risk": null,
+      "confidence": null,
+      "plan": [
+        0,
+        1,
+        2
+      ]
+    },
+    "bounded_three_edge_cycle": {
+      "status": "optimal",
+      "cost": 3,
+      "risk": null,
+      "confidence": null,
+      "plan": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "bounded_three_edge_cycle_adaptativo": {
+      "status": "optimal",
+      "cost": 4,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "route_2_13/20_0": {
+      "status": "optimal",
+      "cost": 836,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_2_13/20_5": {
+      "status": "optimal",
+      "cost": 915,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_2_3/4_0": {
+      "status": "optimal",
+      "cost": 628,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_2_3/4_5": {
+      "status": "optimal",
+      "cost": 688,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_2_9/10_0": {
+      "status": "optimal",
+      "cost": 436,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_2_9/10_5": {
+      "status": "optimal",
+      "cost": 478,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_3_13/20_0": {
+      "status": "optimal",
+      "cost": 1564,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        1,
+        0
+      ]
+    },
+    "route_3_13/20_5": {
+      "status": "optimal",
+      "cost": 1564,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        1,
+        0
+      ]
+    },
+    "route_3_3/4_0": {
+      "status": "optimal",
+      "cost": 1256,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_3_3/4_5": {
+      "status": "optimal",
+      "cost": 1473,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_3_9/10_0": {
+      "status": "optimal",
+      "cost": 872,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_3_9/10_5": {
+      "status": "optimal",
+      "cost": 1023,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_4_13/20_0": {
+      "status": "optimal",
+      "cost": 2349,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        1,
+        0
+      ]
+    },
+    "route_4_13/20_5": {
+      "status": "optimal",
+      "cost": 2349,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        1,
+        0
+      ]
+    },
+    "route_4_3/4_0": {
+      "status": "optimal",
+      "cost": 2147,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_4_3/4_5": {
+      "status": "optimal",
+      "cost": 2349,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        1,
+        0
+      ]
+    },
+    "route_4_9/10_0": {
+      "status": "optimal",
+      "cost": 1491,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "route_4_9/10_5": {
+      "status": "optimal",
+      "cost": 1867,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "mixed_fixed": {
+      "status": "optimal",
+      "cost": 5,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        1,
+        2,
+        2
+      ]
+    },
+    "mixed_adaptive": {
+      "status": "optimal",
+      "cost": 2,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": null
+    },
+    "half_fixed": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "half_adaptive": {
+      "status": "optimal",
+      "cost": 2,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": null
+    },
+    "full_fixed": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "full_adaptive": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "shared_fixed": {
+      "status": "optimal",
+      "cost": 3,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "shared_adaptive": {
+      "status": "optimal",
+      "cost": 3,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": null
+    },
+    "new_00": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_01": {
+      "status": "optimal",
+      "cost": 10,
+      "risk": "1/150",
+      "confidence": "149/150",
+      "plan": [
+        1,
+        2
+      ]
+    },
+    "new_02": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_03": {
+      "status": "optimal",
+      "cost": 44,
+      "risk": "1/150",
+      "confidence": "149/150",
+      "plan": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "new_04": {
+      "status": "optimal",
+      "cost": 68,
+      "risk": "1/120",
+      "confidence": "119/120",
+      "plan": [
+        2,
+        0,
+        0,
+        1
+      ]
+    },
+    "new_05": {
+      "status": "optimal",
+      "cost": 17,
+      "risk": "1/200",
+      "confidence": "199/200",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "new_06": {
+      "status": "optimal",
+      "cost": 5,
+      "risk": "1/300",
+      "confidence": "299/300",
+      "plan": [
+        0,
+        0,
+        1
+      ]
+    },
+    "new_07": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_08": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_09": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_10": {
+      "status": "optimal",
+      "cost": 5,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        1,
+        0,
+        0
+      ]
+    },
+    "new_11": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_12": {
+      "status": "optimal",
+      "cost": 4,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        2,
+        0
+      ]
+    },
+    "new_13": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_14": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_15": {
+      "status": "optimal",
+      "cost": 6,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "new_16": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_17": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_18": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_19": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_20": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_21": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_22": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_23": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_24": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_25": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_26": {
+      "status": "optimal",
+      "cost": 1,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        0,
+        1
+      ]
+    },
+    "new_27": {
+      "status": "optimal",
+      "cost": 6,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "new_28": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_29": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_30": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_31": {
+      "status": "optimal",
+      "cost": 2,
+      "risk": "1/100",
+      "confidence": "99/100",
+      "plan": [
+        0,
+        1
+      ]
+    },
+    "new_32": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_33": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_34": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_35": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_36": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_37": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_38": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_39": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_40": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_41": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_42": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_43": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_44": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_45": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_46": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_47": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_48": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_49": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_50": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_51": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_52": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_53": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_54": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_55": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_56": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_57": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_58": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    },
+    "new_59": {
+      "status": "infeasible",
+      "cost": null,
+      "risk": null,
+      "confidence": null,
+      "plan": null
+    }
+  }
+}

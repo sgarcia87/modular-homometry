@@ -1,0 +1,9472 @@
+[
+  {
+    "name": "bounded_adaptive_four",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "fixed",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "A",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "B",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "C",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_adaptive_four_adaptativo",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "adaptive",
+      "bins": 6,
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "A",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "B",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "C",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_binary_direct",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "fixed",
+      "model": {
+        "T": 360,
+        "nodes": [
+          "ref",
+          "16@1",
+          "16@2",
+          "33@1",
+          "33@2"
+        ],
+        "hypotheses": [
+          "H0",
+          "H1"
+        ],
+        "drift": [
+          [
+            1,
+            2,
+            45
+          ],
+          [
+            3,
+            4,
+            30
+          ]
+        ],
+        "setups": [
+          [
+            "16",
+            1
+          ],
+          [
+            "33",
+            1
+          ]
+        ],
+        "probes": [
+          {
+            "name": "directa R",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              180
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 5,
+                "radius": 100
+              },
+              {
+                "cost": 11,
+                "radius": 30
+              }
+            ]
+          },
+          {
+            "name": "8+8=0+16",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [
+              "16"
+            ],
+            "levels": [
+              {
+                "cost": 3,
+                "radius": 42
+              },
+              {
+                "cost": 6,
+                "radius": 25
+              }
+            ]
+          },
+          {
+            "name": "16+25=0+41",
+            "u": 0,
+            "v": 2,
+            "phase": [
+              0,
+              180
+            ],
+            "setup": [
+              "16"
+            ],
+            "levels": [
+              {
+                "cost": 3,
+                "radius": 42
+              },
+              {
+                "cost": 6,
+                "radius": 25
+              }
+            ]
+          },
+          {
+            "name": "8+25=0+33",
+            "u": 3,
+            "v": 0,
+            "phase": [
+              0,
+              180
+            ],
+            "setup": [
+              "33"
+            ],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 35
+              },
+              {
+                "cost": 8,
+                "radius": 22
+              }
+            ]
+          },
+          {
+            "name": "33+8=0+41",
+            "u": 0,
+            "v": 4,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [
+              "33"
+            ],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 35
+              },
+              {
+                "cost": 8,
+                "radius": 22
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_binary_drift16",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "fixed",
+      "model": {
+        "T": 360,
+        "nodes": [
+          "ref",
+          "16@1",
+          "16@2",
+          "33@1",
+          "33@2"
+        ],
+        "hypotheses": [
+          "H0",
+          "H1"
+        ],
+        "drift": [
+          [
+            1,
+            2,
+            10
+          ],
+          [
+            3,
+            4,
+            0
+          ]
+        ],
+        "setups": [
+          [
+            "16",
+            1
+          ],
+          [
+            "33",
+            1
+          ]
+        ],
+        "probes": [
+          {
+            "name": "directa R",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              180
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 5,
+                "radius": 100
+              },
+              {
+                "cost": 11,
+                "radius": 30
+              }
+            ]
+          },
+          {
+            "name": "8+8=0+16",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [
+              "16"
+            ],
+            "levels": [
+              {
+                "cost": 3,
+                "radius": 42
+              },
+              {
+                "cost": 6,
+                "radius": 25
+              }
+            ]
+          },
+          {
+            "name": "16+25=0+41",
+            "u": 0,
+            "v": 2,
+            "phase": [
+              0,
+              180
+            ],
+            "setup": [
+              "16"
+            ],
+            "levels": [
+              {
+                "cost": 3,
+                "radius": 42
+              },
+              {
+                "cost": 6,
+                "radius": 25
+              }
+            ]
+          },
+          {
+            "name": "8+25=0+33",
+            "u": 3,
+            "v": 0,
+            "phase": [
+              0,
+              180
+            ],
+            "setup": [
+              "33"
+            ],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 35
+              },
+              {
+                "cost": 8,
+                "radius": 22
+              }
+            ]
+          },
+          {
+            "name": "33+8=0+41",
+            "u": 0,
+            "v": 4,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [
+              "33"
+            ],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 35
+              },
+              {
+                "cost": 8,
+                "radius": 22
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_binary_stable16",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "fixed",
+      "model": {
+        "T": 360,
+        "nodes": [
+          "ref",
+          "16@1",
+          "16@2",
+          "33@1",
+          "33@2"
+        ],
+        "hypotheses": [
+          "H0",
+          "H1"
+        ],
+        "drift": [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            3,
+            4,
+            0
+          ]
+        ],
+        "setups": [
+          [
+            "16",
+            1
+          ],
+          [
+            "33",
+            1
+          ]
+        ],
+        "probes": [
+          {
+            "name": "directa R",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              180
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 5,
+                "radius": 100
+              },
+              {
+                "cost": 11,
+                "radius": 30
+              }
+            ]
+          },
+          {
+            "name": "8+8=0+16",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [
+              "16"
+            ],
+            "levels": [
+              {
+                "cost": 3,
+                "radius": 42
+              },
+              {
+                "cost": 6,
+                "radius": 25
+              }
+            ]
+          },
+          {
+            "name": "16+25=0+41",
+            "u": 0,
+            "v": 2,
+            "phase": [
+              0,
+              180
+            ],
+            "setup": [
+              "16"
+            ],
+            "levels": [
+              {
+                "cost": 3,
+                "radius": 42
+              },
+              {
+                "cost": 6,
+                "radius": 25
+              }
+            ]
+          },
+          {
+            "name": "8+25=0+33",
+            "u": 3,
+            "v": 0,
+            "phase": [
+              0,
+              180
+            ],
+            "setup": [
+              "33"
+            ],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 35
+              },
+              {
+                "cost": 8,
+                "radius": 22
+              }
+            ]
+          },
+          {
+            "name": "33+8=0+41",
+            "u": 0,
+            "v": 4,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [
+              "33"
+            ],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 35
+              },
+              {
+                "cost": 8,
+                "radius": 22
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_boundary_touch",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "fixed",
+      "model": {
+        "T": 360,
+        "nodes": [
+          "ref",
+          "a@1",
+          "a@2"
+        ],
+        "hypotheses": [
+          "H0",
+          "H1"
+        ],
+        "drift": [
+          [
+            1,
+            2,
+            10
+          ]
+        ],
+        "setups": [],
+        "probes": [
+          {
+            "name": "first",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 40
+              }
+            ]
+          },
+          {
+            "name": "second",
+            "u": 0,
+            "v": 2,
+            "phase": [
+              0,
+              180
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 40
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_shared_reading",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "fixed",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref",
+          "2"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "2+0=1+1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "2+3=0+5",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "2+4=0+6",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              12,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "3+1+1=5+0+0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 2,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "4+1+1=6+0+0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 2,
+                "radius": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_shared_reading_adaptativo",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "adaptive",
+      "bins": 6,
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref",
+          "2"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "2+0=1+1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "2+3=0+5",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "2+4=0+6",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              12,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "3+1+1=5+0+0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 2,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "4+1+1=6+0+0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 2,
+                "radius": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_ternary_1",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "fixed",
+      "model": {
+        "T": 360,
+        "nodes": [
+          "ref",
+          "13"
+        ],
+        "hypotheses": [
+          "H0",
+          "H1",
+          "H2"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "directa",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              120,
+              240
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 6,
+                "radius": 65
+              },
+              {
+                "cost": 13,
+                "radius": 40
+              }
+            ]
+          },
+          {
+            "name": "5+8=0+13",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              120,
+              240
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 30
+              },
+              {
+                "cost": 7,
+                "radius": 18
+              }
+            ]
+          },
+          {
+            "name": "13+16=0+29",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 30
+              },
+              {
+                "cost": 7,
+                "radius": 18
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_ternary_2",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "fixed",
+      "model": {
+        "T": 360,
+        "nodes": [
+          "ref",
+          "37"
+        ],
+        "hypotheses": [
+          "H0",
+          "H1",
+          "H2"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "directa",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              240,
+              120
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 6,
+                "radius": 65
+              },
+              {
+                "cost": 13,
+                "radius": 40
+              }
+            ]
+          },
+          {
+            "name": "6+31=0+37",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              120,
+              240
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 30
+              },
+              {
+                "cost": 7,
+                "radius": 18
+              }
+            ]
+          },
+          {
+            "name": "37+36=0+73",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              120,
+              240
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 30
+              },
+              {
+                "cost": 7,
+                "radius": 18
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_three_edge_cycle",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "fixed",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref",
+          "2",
+          "5"
+        ],
+        "hypotheses": [
+          "H0",
+          "H1"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "2+0=1+1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "5+0=2+3",
+            "u": 1,
+            "v": 2,
+            "phase": [
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "3+3=5+1",
+            "u": 2,
+            "v": 0,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "0+0+3=1+1+1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "bounded_three_edge_cycle_adaptativo",
+    "request": {
+      "uncertainty": "bounded",
+      "mode": "adaptive",
+      "bins": 6,
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref",
+          "2",
+          "5"
+        ],
+        "hypotheses": [
+          "H0",
+          "H1"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "2+0=1+1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "5+0=2+3",
+            "u": 1,
+            "v": 2,
+            "phase": [
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "3+3=5+1",
+            "u": 2,
+            "v": 0,
+            "phase": [
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 1,
+                "radius": 1
+              }
+            ]
+          },
+          {
+            "name": "0+0+3=1+1+1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "cost": 4,
+                "radius": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_2_13/20_0",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "815730721/25600000000",
+              "815730721/25600000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_2_13/20_5",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "815730721/25600000000",
+              "815730721/25600000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_2_3/4_0",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "43441281/1024000000",
+              "43441281/1024000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_2_3/4_5",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "43441281/1024000000",
+              "43441281/1024000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_2_9/10_0",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "390971529/6400000000",
+              "390971529/6400000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_2_9/10_5",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1800
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "390971529/6400000000",
+              "390971529/6400000000"
+            ],
+            "levels": [
+              {
+                "radius": 899,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_3_13/20_0",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "815730721/25600000000",
+              "815730721/25600000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_3_13/20_5",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "815730721/25600000000",
+              "815730721/25600000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_3_3/4_0",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "43441281/1024000000",
+              "43441281/1024000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_3_3/4_5",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "43441281/1024000000",
+              "43441281/1024000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_3_9/10_0",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "390971529/6400000000",
+              "390971529/6400000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_3_9/10_5",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1200,
+              2400
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "390971529/6400000000",
+              "390971529/6400000000"
+            ],
+            "levels": [
+              {
+                "radius": 599,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_4_13/20_0",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "815730721/25600000000",
+              "815730721/25600000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_4_13/20_5",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "815730721/25600000000",
+              "815730721/25600000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_4_3/4_0",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "43441281/1024000000",
+              "43441281/1024000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_4_3/4_5",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "43441281/1024000000",
+              "43441281/1024000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_4_9/10_0",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "390971529/6400000000",
+              "390971529/6400000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_4_9/10_5",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 3600,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "direct",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "direct",
+            "snr2": [
+              "23298085122481/4096000000000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "bridge16",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              900,
+              1800,
+              2700
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "390971529/6400000000",
+              "390971529/6400000000"
+            ],
+            "levels": [
+              {
+                "radius": 449,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "mixed_fixed",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "A",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/400"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "B",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/400"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "C",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/400"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          }
+        ],
+        "risk_budget": "1/100"
+      }
+    }
+  },
+  {
+    "name": "mixed_adaptive",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "A",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/400"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "B",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/400"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "C",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/400"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          }
+        ],
+        "risk_budget": "1/100"
+      },
+      "bins": 6
+    }
+  },
+  {
+    "name": "half_fixed",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "A",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "B",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "C",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          }
+        ],
+        "risk_budget": "1/100"
+      }
+    }
+  },
+  {
+    "name": "half_adaptive",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "A",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "B",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "C",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          }
+        ],
+        "risk_budget": "1/100"
+      },
+      "bins": 6
+    }
+  },
+  {
+    "name": "full_fixed",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "A",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "B",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "C",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          }
+        ],
+        "risk_budget": "1/100"
+      }
+    }
+  },
+  {
+    "name": "full_adaptive",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "A",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "B",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          },
+          {
+            "name": "C",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "120"
+            ]
+          }
+        ],
+        "risk_budget": "1/100"
+      },
+      "bins": 6
+    }
+  },
+  {
+    "name": "shared_fixed",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref",
+          "2"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "2+0=1+1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "150"
+            ]
+          },
+          {
+            "name": "2+3=0+5",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "150"
+            ]
+          },
+          {
+            "name": "2+4=0+6",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              12,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "150"
+            ]
+          },
+          {
+            "name": "3+1+1=5+0+0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "75"
+            ]
+          },
+          {
+            "name": "4+1+1=6+0+0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "75"
+            ]
+          }
+        ],
+        "risk_budget": "1/100"
+      }
+    }
+  },
+  {
+    "name": "shared_adaptive",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 24,
+        "nodes": [
+          "ref",
+          "2"
+        ],
+        "hypotheses": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "drift": [],
+        "setups": [],
+        "probes": [
+          {
+            "name": "2+0=1+1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "150"
+            ]
+          },
+          {
+            "name": "2+3=0+5",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "150"
+            ]
+          },
+          {
+            "name": "2+4=0+6",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              0,
+              12,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "150"
+            ]
+          },
+          {
+            "name": "3+1+1=5+0+0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "75"
+            ]
+          },
+          {
+            "name": "4+1+1=6+0+0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              12,
+              0,
+              12
+            ],
+            "setup": [],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "kind": "direct",
+            "snr2": [
+              "75"
+            ]
+          }
+        ],
+        "risk_budget": "1/100"
+      },
+      "bins": 6
+    }
+  },
+  {
+    "name": "new_00",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              9,
+              9,
+              6,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "14",
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              },
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              10,
+              1,
+              8
+            ],
+            "kind": "direct",
+            "snr2": [
+              "2"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_01",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              8,
+              11,
+              2,
+              4
+            ],
+            "kind": "direct",
+            "snr2": [
+              "13"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              6,
+              5,
+              4,
+              11
+            ],
+            "kind": "direct",
+            "snr2": [
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_02",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1
+            ],
+            "kind": "direct",
+            "snr2": [
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              6,
+              5
+            ],
+            "kind": "direct",
+            "snr2": [
+              "4"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_03",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              5,
+              10
+            ],
+            "kind": "direct",
+            "snr2": [
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              11,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "4",
+              "3"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              },
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              3,
+              11
+            ],
+            "kind": "direct",
+            "snr2": [
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              4,
+              0
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "13",
+              "12"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ],
+        "drift": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_04",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              1,
+              0,
+              0,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "2"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              8,
+              4,
+              8,
+              7
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "10",
+              "4"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              9,
+              7,
+              3,
+              6
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "12",
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              8,
+              1,
+              5,
+              6
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "3",
+              "9"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_05",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              3
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "14",
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              9,
+              0
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "20",
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              8,
+              2
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "6",
+              "3"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_06",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              10,
+              10,
+              4
+            ],
+            "kind": "direct",
+            "snr2": [
+              "13"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              1,
+              3,
+              11
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "4",
+              "14"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              1,
+              4,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "16"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_07",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              3,
+              7,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "15",
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              9,
+              0,
+              4,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "13",
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_08",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              2,
+              6,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              5,
+              4,
+              6,
+              2
+            ],
+            "kind": "direct",
+            "snr2": [
+              "9"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              5,
+              9
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "14",
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              5,
+              4,
+              8
+            ],
+            "kind": "direct",
+            "snr2": [
+              "6"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              },
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_09",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              3,
+              0
+            ],
+            "kind": "direct",
+            "snr2": [
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              6,
+              2
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "12",
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          },
+          {
+            "name": "p2",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              4,
+              8
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "15",
+              "7"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ],
+        "drift": [
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_10",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              10,
+              2,
+              5
+            ],
+            "kind": "direct",
+            "snr2": [
+              "11"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              9,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "5",
+              "13"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              7,
+              8,
+              0
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "18",
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_11",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              9,
+              4
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "4",
+              "17"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              10,
+              8
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "8",
+              "16"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              2,
+              8
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "18",
+              "17"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_12",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              7
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "8",
+              "2"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              9,
+              2
+            ],
+            "kind": "direct",
+            "snr2": [
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              1,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "13",
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_13",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              11,
+              1,
+              10
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "8",
+              "16"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              5,
+              7,
+              3
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "6",
+              "11"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              8,
+              1,
+              1
+            ],
+            "kind": "direct",
+            "snr2": [
+              "9"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_14",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              7,
+              3,
+              3
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "11",
+              "3"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              8,
+              10,
+              1,
+              7
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "5",
+              "9"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              1,
+              4,
+              4,
+              0
+            ],
+            "kind": "direct",
+            "snr2": [
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              4,
+              3,
+              3
+            ],
+            "kind": "direct",
+            "snr2": [
+              "18"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_15",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              3,
+              6
+            ],
+            "kind": "direct",
+            "snr2": [
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              4
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "16",
+              "11"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              8,
+              0
+            ],
+            "kind": "direct",
+            "snr2": [
+              "2"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              1,
+              3
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "3",
+              "14"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              },
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ],
+        "drift": [
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_16",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              8,
+              6,
+              2
+            ],
+            "kind": "direct",
+            "snr2": [
+              "12"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              1,
+              3
+            ],
+            "kind": "direct",
+            "snr2": [
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_17",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              9,
+              6
+            ],
+            "kind": "direct",
+            "snr2": [
+              "2"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              },
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              6
+            ],
+            "kind": "direct",
+            "snr2": [
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              8,
+              10
+            ],
+            "kind": "direct",
+            "snr2": [
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_18",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              8,
+              2,
+              11
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "16",
+              "16"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              7,
+              10,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "4",
+              "16"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              },
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              5,
+              0,
+              10,
+              1
+            ],
+            "kind": "direct",
+            "snr2": [
+              "18"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              4,
+              5,
+              6
+            ],
+            "kind": "direct",
+            "snr2": [
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_19",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              8,
+              8
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "14",
+              "16"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              3
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "14",
+              "6"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_20",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              9,
+              8,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "3",
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              8,
+              3,
+              11,
+              3
+            ],
+            "kind": "direct",
+            "snr2": [
+              "11"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_21",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              7,
+              7,
+              2,
+              10
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "4",
+              "16"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              6,
+              10,
+              9,
+              0
+            ],
+            "kind": "direct",
+            "snr2": [
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              11,
+              11,
+              9,
+              2
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "2",
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ],
+        "drift": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_22",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              8,
+              0,
+              4
+            ],
+            "kind": "direct",
+            "snr2": [
+              "11"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              5,
+              9
+            ],
+            "kind": "direct",
+            "snr2": [
+              "12"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              6,
+              9
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "7",
+              "7"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              5,
+              10
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "8",
+              "11"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_23",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              3,
+              7,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "17",
+              "12"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              5,
+              6
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "17",
+              "10"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_24",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              9,
+              8
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "17",
+              "6"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              2,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "8",
+              "17"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              6,
+              2,
+              9
+            ],
+            "kind": "direct",
+            "snr2": [
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_25",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              3,
+              4,
+              9
+            ],
+            "kind": "direct",
+            "snr2": [
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              10,
+              3,
+              4
+            ],
+            "kind": "direct",
+            "snr2": [
+              "18"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_26",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              9
+            ],
+            "kind": "direct",
+            "snr2": [
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              },
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              7,
+              7
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "7",
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              5,
+              11
+            ],
+            "kind": "direct",
+            "snr2": [
+              "2"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              10,
+              4
+            ],
+            "kind": "direct",
+            "snr2": [
+              "9"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_27",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              1,
+              4
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "5",
+              "7"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              6,
+              4
+            ],
+            "kind": "direct",
+            "snr2": [
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              2,
+              9
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "20",
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              11,
+              4
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "14",
+              "11"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ],
+        "drift": [
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_28",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              7,
+              7,
+              7
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "2",
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              3,
+              3
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "6",
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              0,
+              5
+            ],
+            "kind": "direct",
+            "snr2": [
+              "7"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_29",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              0,
+              6,
+              9,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "13"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              3,
+              2,
+              3,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "3",
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              },
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              2,
+              2,
+              0,
+              4
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "2",
+              "9"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              10,
+              9,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "5",
+              "9"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_30",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              7,
+              7,
+              1
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "1",
+              "17"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              1,
+              10,
+              10
+            ],
+            "kind": "direct",
+            "snr2": [
+              "9"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_31",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              11,
+              3
+            ],
+            "kind": "direct",
+            "snr2": [
+              "18"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              11
+            ],
+            "kind": "direct",
+            "snr2": [
+              "18"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_32",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "10"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              4
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "1",
+              "6"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              3
+            ],
+            "kind": "direct",
+            "snr2": [
+              "14"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              6,
+              1
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "5",
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_33",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              5,
+              3,
+              5,
+              7
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "18",
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              11,
+              5,
+              4,
+              2
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "16",
+              "4"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0
+          },
+          {
+            "name": "p2",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              2,
+              9,
+              10,
+              8
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "4",
+              "6"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ],
+        "drift": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_34",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              9,
+              11,
+              9,
+              5
+            ],
+            "kind": "direct",
+            "snr2": [
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              6,
+              7,
+              5,
+              11
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "20",
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_35",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "fixed",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              11,
+              10
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "18",
+              "6"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              10,
+              0,
+              6
+            ],
+            "kind": "direct",
+            "snr2": [
+              "1"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              8,
+              9,
+              6
+            ],
+            "kind": "direct",
+            "snr2": [
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "new_36",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              0,
+              3
+            ],
+            "kind": "direct",
+            "snr2": [
+              "18"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              7,
+              7,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "18",
+              "11"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              9,
+              6
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "6",
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              1,
+              6
+            ],
+            "kind": "direct",
+            "snr2": [
+              "16"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_37",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              8,
+              5
+            ],
+            "kind": "direct",
+            "snr2": [
+              "9"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              2,
+              1
+            ],
+            "kind": "direct",
+            "snr2": [
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              6,
+              2
+            ],
+            "kind": "direct",
+            "snr2": [
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_38",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              0,
+              3,
+              8
+            ],
+            "kind": "direct",
+            "snr2": [
+              "6"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              9,
+              3,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              6,
+              3,
+              5
+            ],
+            "kind": "direct",
+            "snr2": [
+              "3"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_39",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              3,
+              2
+            ],
+            "kind": "direct",
+            "snr2": [
+              "14"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              5,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "18"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ],
+        "drift": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_40",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              5,
+              3,
+              2
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "7",
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              2,
+              1,
+              9
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "19",
+              "14"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              },
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_41",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              10,
+              3,
+              3,
+              2
+            ],
+            "kind": "direct",
+            "snr2": [
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              8,
+              0,
+              9,
+              3
+            ],
+            "kind": "direct",
+            "snr2": [
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              },
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_42",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              10,
+              5,
+              5
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "19",
+              "4"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              1,
+              6,
+              2
+            ],
+            "kind": "direct",
+            "snr2": [
+              "3"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              1,
+              11
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "12",
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              },
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              3,
+              10
+            ],
+            "kind": "direct",
+            "snr2": [
+              "17"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_43",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              11,
+              9,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              2,
+              1,
+              6
+            ],
+            "kind": "direct",
+            "snr2": [
+              "18"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              3,
+              10,
+              3
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "12",
+              "3"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              7,
+              6,
+              0
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "3",
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_44",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              2,
+              9
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "11",
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              5,
+              1,
+              2
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "12",
+              "2"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_45",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              7,
+              0,
+              7,
+              1
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "16",
+              "13"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              10,
+              7,
+              10,
+              6
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "5",
+              "12"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          },
+          {
+            "name": "p2",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              6,
+              2,
+              5,
+              5
+            ],
+            "kind": "direct",
+            "snr2": [
+              "4"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              5,
+              8,
+              7,
+              7
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "10",
+              "2"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ],
+        "drift": [
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_46",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              5,
+              2,
+              2,
+              3
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "2",
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              5,
+              8,
+              9
+            ],
+            "kind": "direct",
+            "snr2": [
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              5,
+              1,
+              10
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "3",
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              5,
+              8,
+              11
+            ],
+            "kind": "direct",
+            "snr2": [
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_47",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              7,
+              2,
+              4,
+              7
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "2",
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              3,
+              1,
+              10,
+              10
+            ],
+            "kind": "direct",
+            "snr2": [
+              "14"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              7,
+              2,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              },
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              10,
+              7,
+              6,
+              7
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "5",
+              "7"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_48",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              6
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "16",
+              "17"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              9
+            ],
+            "kind": "direct",
+            "snr2": [
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              1,
+              0
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "5",
+              "14"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_49",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              10,
+              10,
+              2
+            ],
+            "kind": "direct",
+            "snr2": [
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              8,
+              5,
+              1
+            ],
+            "kind": "direct",
+            "snr2": [
+              "16"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_50",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              11,
+              9,
+              10
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "7",
+              "14"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              3,
+              8,
+              4
+            ],
+            "kind": "direct",
+            "snr2": [
+              "19"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_51",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              1,
+              11,
+              6
+            ],
+            "kind": "direct",
+            "snr2": [
+              "12"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 1,
+            "phase": [
+              6,
+              10,
+              11
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "6",
+              "7"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ],
+        "drift": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_52",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              5,
+              7,
+              10,
+              3
+            ],
+            "kind": "direct",
+            "snr2": [
+              "3"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              11,
+              7,
+              3,
+              10
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "14",
+              "7"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_53",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              2,
+              4,
+              11
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "15",
+              "11"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              3,
+              6,
+              9,
+              1
+            ],
+            "kind": "direct",
+            "snr2": [
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              0,
+              7,
+              10,
+              1
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "2",
+              "6"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              6,
+              1,
+              3
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "10",
+              "13"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              },
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_54",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              1,
+              4
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "7",
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              3,
+              4,
+              5
+            ],
+            "kind": "direct",
+            "snr2": [
+              "10"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              },
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              10,
+              2,
+              3
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "19",
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              1,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_55",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              0,
+              4,
+              2
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "5",
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/300"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              9,
+              2,
+              5
+            ],
+            "kind": "direct",
+            "snr2": [
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              10,
+              6,
+              10
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "5",
+              "5"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p3",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              4,
+              10
+            ],
+            "kind": "direct",
+            "snr2": [
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_56",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              2,
+              8
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "9",
+              "18"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 1,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              7,
+              11
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "17",
+              "6"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              }
+            ],
+            "bridge_drift": 0
+          },
+          {
+            "name": "p2",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              7
+            ],
+            "kind": "direct",
+            "snr2": [
+              "3"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 3,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_57",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              3,
+              2,
+              10
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "19",
+              "17"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              7,
+              2,
+              2
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "19",
+              "15"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/300"
+              },
+              {
+                "radius": 1,
+                "risk": "1/300"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ],
+        "drift": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_58",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref"
+        ],
+        "hypotheses": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              5,
+              11,
+              4,
+              8
+            ],
+            "kind": "direct",
+            "snr2": [
+              "12"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ],
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 0,
+            "v": 0,
+            "phase": [
+              4,
+              9,
+              6,
+              4
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "14",
+              "20"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  },
+  {
+    "name": "new_59",
+    "request": {
+      "uncertainty": "gaussian",
+      "mode": "adaptive",
+      "model": {
+        "T": 12,
+        "nodes": [
+          "ref",
+          "aux"
+        ],
+        "hypotheses": [
+          "0",
+          "1"
+        ],
+        "risk_budget": "1/100",
+        "probes": [
+          {
+            "name": "p0",
+            "u": 0,
+            "v": 1,
+            "phase": [
+              1,
+              10
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "2",
+              "3"
+            ],
+            "levels": [
+              {
+                "radius": 3,
+                "risk": "1/200"
+              },
+              {
+                "radius": 3,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          },
+          {
+            "name": "p1",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              11,
+              9
+            ],
+            "kind": "direct",
+            "snr2": [
+              "8"
+            ],
+            "levels": [
+              {
+                "radius": 2,
+                "risk": "1/100"
+              },
+              {
+                "radius": 1,
+                "risk": "1/100"
+              }
+            ]
+          },
+          {
+            "name": "p2",
+            "u": 1,
+            "v": 0,
+            "phase": [
+              9,
+              9
+            ],
+            "kind": "bridge",
+            "snr2": [
+              "10",
+              "6"
+            ],
+            "levels": [
+              {
+                "radius": 1,
+                "risk": "1/100"
+              },
+              {
+                "radius": 2,
+                "risk": "1/200"
+              }
+            ],
+            "bridge_drift": 0,
+            "setup": [
+              "S"
+            ]
+          }
+        ],
+        "repeat_cap": 200,
+        "setups": [
+          [
+            "S",
+            2
+          ]
+        ]
+      },
+      "bins": 3
+    }
+  }
+]
