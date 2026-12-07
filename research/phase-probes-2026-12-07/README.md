@@ -1,6 +1,6 @@
 # Phase-probe selection under bounded uncertainty (7 December 2026)
 
-Research direction: Sergi Garcia Mecinas; AI-assisted work by ChatGPT and Dot.
+Research direction: Sergi Garcia Mecinas; AI-assisted research and checks.
 This is a research snapshot, not a new stable version or a priority claim.
 
 - [Invisible phases and bridge probes](invisible-phases/LEEME.md): exact synthetic index-two and index-three lattice examples, 32/33 auxiliary modes repair the binary ambiguity.

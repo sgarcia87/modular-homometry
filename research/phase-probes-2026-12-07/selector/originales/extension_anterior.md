@@ -5,7 +5,7 @@
 Python 3, solo biblioteca estándar. Desde esta carpeta:
     python auditar.py
 Se verifican los 28 hashes internos de los tres originales, se ejecuta la
-prueba de Dot (5.000 casos y 144 controles de presupuestos), se recalculan
+prueba original (5.000 casos y 144 controles de presupuestos), se recalculan
 los residuos de las curvas archivadas y se generan los nuevos resultados.
 La ejecución de referencia produjo el JSON incluido. El subproceso de
 Python emitió un aviso del entorno de arranque ajeno al proyecto en stderr,
@@ -13,7 +13,7 @@ pero devolvió código 0 y un JSON idéntico al original.
 
 ## Georgia: alcance y resultado nuevo
 Los archivos RAW originales y el binario DIFFaX no están incluidos en los
-paquetes de Dot. No se repite aquí la generación de perfiles, la optimización
+paquetes originales. No se repite aquí la generación de perfiles, la optimización
 de las rejillas ni la decodificación RAW. Se usan las 2.101 observaciones y
 los perfiles ajustados almacenados en anatasa/curvas.csv (10–52°), procedentes
 según el original de la medida Georgia KGa-1b de 3.401 puntos. Las dos copias

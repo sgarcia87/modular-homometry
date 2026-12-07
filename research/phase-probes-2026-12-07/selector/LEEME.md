@@ -14,7 +14,7 @@ los errores permitidos. También calcula un árbol adaptativo de coste minimax
 para un alfabeto finito de intervalos de fase. Devuelve certificados positivos y
 negativos; agotamiento del presupuesto de búsqueda no significa imposibilidad.
 
-La parte nueva respecto a los paquetes de Dot es la optimización conjunta:
+La parte nueva respecto a los paquetes originales es la optimización conjunta:
 las lecturas pueden compartir fases auxiliares, costes de montaje y restricciones
 de deriva. El resultado depende del catálogo, el menú y el modelo de ruido.
 No basta con comprar por separado el mejor puente para cada relación.
@@ -180,7 +180,7 @@ controles es exhaustiva y no tiene un límite propio de estados.
 
 ## 5. Resultados de los catálogos históricos
 
-Fuente: los ZIP de Dot conservados en `originales`, verificados por sus
+Fuente: los ZIP originales conservados en `originales`, verificados por sus
 manifiestos. `extension_anterior.md` conserva la nota anterior (incluida
 la parte cristalográfica, que no se vuelve a estudiar aquí).
 
@@ -231,7 +231,7 @@ El coste es un índice del modelo ilustrativo, no tiempo de laboratorio.
 Con otro menú angular de costes enteros (grados), la deriva cambia la
 decisión: (D16,D33)=(0,0) -> puente16, coste7; (10,0) -> puente33,
 coste9; (45,30) -> directa, coste11. En los dos catálogos ternarios de
-Dot, el menú ilustrativo de la directa y un puente da coste11, usando
+la nota original, el menú ilustrativo de la directa y un puente da coste11, usando
 una lectura de radio30 grados y otra de radio18 grados. Dos lecturas
 de radio30 grados se tocan en la frontera60 y no garantizan separación.
 
