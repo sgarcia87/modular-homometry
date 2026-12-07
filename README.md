@@ -50,3 +50,9 @@ This documentation-only revision adds cross-references; it changes no theorem, c
 ## Copyright and reuse
 
 **All rights reserved.** See [LICENSE.md](LICENSE.md) for the rights notice, third-party and legal exceptions, and the absence of a general reuse license. Academic citation is welcome; this is a public research repository, not a grant of open-source rights.
+
+## Phase-probe selection — research snapshot (7 December 2026)
+
+The separate [phase-probe research branch](https://github.com/sgarcia87/modular-homometry/tree/2af105b05a28f897105b031eaa35df4bb1ad79e8/research/phase-probes-2026-12-07) preserves the invisible-phase examples, bridge probes, bounded-noise selector, exact fixed and finite-alphabet adaptive policies, and the [global-confidence extension](https://github.com/sgarcia87/modular-homometry/blob/2af105b05a28f897105b031eaa35df4bb1ad79e8/research/phase-probes-2026-12-07/global-confidence/LEEME.md). The latter reports 98 verified records, 362 rejected mutations and 1,421 calibration controls; its statistical guarantee is conditional on the specified noise model. The exact selector is optimal only within its declared catalogue and error model. These are research results, not measured instrumental feasibility or universal superiority. The modular-word theorems and v0.3.4 remain unchanged.
+
+The connection with [IAMath RC7.9](https://github.com/sgarcia87/iam-certified-reasoning/tree/137738639339637e1ebf9b5a2646551d79cfc8b1/candidates/rc7.9-recursive-preview-2026-12-07) is observational design and certified ambiguity: the bounded phase selector is retained in the earlier IAMath integration, while the Gaussian global-confidence extension is separate. Experimental acquisition selection and calibration traceability belong to Observa Lab, not to the modular theorem. No experimental validation of the Sebti models or claim of exact homometry of those models is made.
